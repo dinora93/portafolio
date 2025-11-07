@@ -1,12 +1,12 @@
 import React from "react";
 import "../styles/About.css";
-import AboutDetails from "./AboutDetails"; 
+import AboutDetails from "./AboutDetails";
 
 export default function About() {
   return (
     <>
       <section className="about-hero" id="about">
-        
+
         <div className="about-clouds" aria-hidden="true"></div>
 
         <div className="about-inner">
@@ -16,18 +16,20 @@ export default function About() {
 
             <div className="about-body">
               <p>
-                I started building on the web during my studies and never stopped.
-                I enjoy turning ideas into polished interfaces using React and modern frontend tools.
+                Empecé a desarrollar para la web durante mis estudios y nunca he parado.
+
+                Disfruto transformando ideas en interfaces impecables usando React y herramientas modernas de frontend.
               </p>
 
               <p>
-                I’ve worked on projects that focus on UX, performance and accessibility.
-                I like to learn new patterns, keep code clean, and ship features that delight users.
+                He trabajado en proyectos centrados en la experiencia de usuario (UX), el rendimiento y la accesibilidad.
+                Me gusta aprender nuevos patrones, mantener el código limpio y desarrollar funcionalidades que encanten a los usuarios.
               </p>
 
               <p>
-                These days I build personal projects, contribute to collaborative apps,
-                and refine my skills building fast, maintainable frontends.
+                Actualmente desarrollo proyectos personales, contribuyo a aplicaciones colaborativas
+
+                y perfecciono mis habilidades creando frontends rápidos y fáciles de mantener.
               </p>
             </div>
           </div>
@@ -48,7 +50,7 @@ export default function About() {
       {/* ✅ NUEVA SECCIÓN DE DETALLES */}
       <AboutDetails />
 
-      
+
     </>
   );
 }

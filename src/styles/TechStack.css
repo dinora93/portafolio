@@ -9,7 +9,7 @@
   font-size: 2rem;
   font-weight: 700;
   margin-bottom: 2rem;
-  color: var(--accent-color, #6E3C82);
+  color: var(--accent-color, black);
 }
 
 .categories-grid {

@@ -101,7 +101,7 @@ const Projects = () => {
   const projects = [
      {
       id: 1,
-      title: "Project 4",
+      title: "Project 1",
       laptopImage:
         "https://res.cloudinary.com/dmnbaipjy/image/upload/v1762542512/Captura_de_pantalla_2025-11-07_130722_mjywhe.png",
       mobileImage:
@@ -131,7 +131,7 @@ const Projects = () => {
     },
     {
       id: 4,
-      title: "Project 1",
+      title: "Project 4",
       laptopImage:
         "https://res.cloudinary.com/dmnbaipjy/image/upload/v1762537534/Captura_de_pantalla_2025-11-07_114352_fgmecd.png",
       mobileImage:
