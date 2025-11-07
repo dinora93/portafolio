@@ -1,0 +1,285 @@
+.projects-section {
+  padding: 5rem 0;
+  background-color: #f9fafb;
+}
+
+.projects-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.projects-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.header-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.header-subtitle {
+  font-size: 1.125rem;
+  color: #6b7280;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+}
+
+@media (min-width: 1024px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Project Card */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem;
+  transition: transform 0.3s ease;
+  perspective: 1000px;
+}
+
+/* Mockup Container */
+.mockup-container {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+}
+
+/* MacBook */
+.macbook-container {
+  position: relative;
+  perspective: 1000px;
+  transform-style: preserve-3d;
+}
+
+.macbook-screen {
+  background-color: #1a1a1a;
+  border-radius: 12px 12px 0 0;
+  padding: 12px;
+  box-shadow: 0 20px 60px -10px rgba(0, 0, 0, 0.3);
+  position: relative;
+  border: 2px solid #444;
+}
+
+.macbook-camera-notch {
+  position: absolute;
+  top: 0.4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0.4rem;
+  height: 0.4rem;
+  background-color: #333;
+  border-radius: 50%;
+  border: 1px solid #444;
+}
+
+.macbook-display {
+  background-color: white;
+  border-radius: 0.3rem;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  border: 2px solid #000;
+  transition: box-shadow 0.3s ease;
+}
+
+.macbook-display-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.macbook-base {
+  position: relative;
+  height: 20px;
+  background: linear-gradient(to bottom, #c0c0c0, #a8a8a8);
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 4px 20px -5px rgba(0, 0, 0, 0.2);
+}
+
+.macbook-hinge {
+  position: absolute;
+  top: -4px;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(to bottom, #888, #666);
+}
+
+.macbook-keyboard {
+  position: absolute;
+  top: 0;
+  left: 10%;
+  right: 10%;
+  height: 100%;
+  background: linear-gradient(to bottom, #d4d4d4, #b8b8b8);
+  border-radius: 0 0 6px 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.macbook-trackpad {
+  width: 30%;
+  height: 60%;
+  background-color: #a0a0a0;
+  border-radius: 0.3rem;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* Android Phone */
+.android-mockup {
+  position: absolute;
+  bottom: -1rem;
+  left: 2rem;
+  z-index: 10;
+  transition: transform 0.3s ease;
+}
+
+.android-phone {
+  background-color: #1a1a1a;
+  border-radius: 2rem;
+  padding: 0.6rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
+  width: 9rem;
+  position: relative;
+  border: 2px solid #2d2d2d;
+}
+
+.android-screen {
+  background-color: white;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  aspect-ratio: 9 / 19.5;
+  position: relative;
+}
+
+.android-status-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1.5rem;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3), transparent);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0.5rem;
+}
+
+.android-time {
+  font-size: 0.5rem;
+  color: white;
+  font-weight: 500;
+}
+
+.android-icons {
+  display: flex;
+  gap: 0.2rem;
+}
+
+.android-icon {
+  width: 0.4rem;
+  height: 0.4rem;
+  background-color: white;
+  border-radius: 0.1rem;
+}
+
+.android-screen-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.android-nav-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.4), transparent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.android-nav-button {
+  width: 1.5rem;
+  height: 0.2rem;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 0.1rem;
+}
+
+.android-power-button,
+.android-volume-button {
+  position: absolute;
+  right: -0.2rem;
+  background-color: #2d2d2d;
+  border-radius: 0 0.1rem 0.1rem 0;
+}
+
+.android-power-button {
+  top: 3rem;
+  width: 0.15rem;
+  height: 2rem;
+}
+
+.android-volume-button {
+  top: 5.5rem;
+  width: 0.15rem;
+  height: 1.2rem;
+}
+
+/* Info Section */
+.project-info {
+  text-align: center;
+  margin-top: 4rem;
+}
+
+.project-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.project-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.project-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.5rem;
+  background-color: white;
+  border: 2px solid #111827;
+  border-radius: 9999px;
+  color: #111827;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.project-button.hovered {
+  background-color: #111827;
+  color: white;
+}
+
+.button-icon {
+  font-size: 1.25rem;
+}

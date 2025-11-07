@@ -1,0 +1,133 @@
+/* variables (si ya usas variables, usa las tuyas) */
+:root {
+  --bg-dark: #0b0d10;
+  --muted: #9aa3ae;
+  --card-bg: #111319;
+  --accent: #8d6df1;
+}
+
+/* contenedor sección */
+.about-hero {
+  position: relative;
+  background: linear-gradient(180deg, #0b0d10 0%, #0f1114 100%);
+  color: #eef2f6;
+  overflow: hidden;
+}
+
+/* nubes (usa tu svg local o background-image) */
+.about-clouds {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 260px;
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+  pointer-events: none;
+  opacity: 0.95;
+}
+
+/* contenido principal centrado */
+.about-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 6.5rem 1.5rem 4rem; /* espacio superior amplio como en la referencia */
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+/* LEFT: texto */
+.about-left {
+  flex: 1 1 58%;
+  min-width: 280px;
+}
+
+.about-title {
+  font-size: clamp(2rem, 4.5vw, 3.6rem); /* grande y responsive */
+  margin: 0 0 1.2rem 0;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #f6f7f9;
+  text-shadow: 0 2px 0 rgba(0,0,0,0.35);
+}
+
+/* párrafos con espacio interior y tamaño similar al ejemplo */
+.about-body p {
+  max-width: 640px;
+  color: var(--muted);
+  line-height: 1.65;
+  margin-bottom: 1rem;
+  font-size: 0.97rem;
+}
+
+/* RIGHT: foto */
+.about-right {
+  flex: 0 0 36%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-width: 240px;
+}
+
+/* marco y foto circular/recortada (en la referencia la foto está recortada en silueta) */
+.about-photo-frame {
+  width: 360px;
+  max-width: 42vw;
+  aspect-ratio: 1 / 1.4; /* tall portrait shape similar a Josh */
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: visible;
+}
+
+/* la imagen: permitimos que sobresalga para efecto recortado */
+.about-photo {
+  width: auto;
+  height: 480px; /* ajusta según tu imagen */
+  max-height: 62vh;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 18px 40px rgba(12,14,20,0.65);
+  transform-origin: center bottom;
+  transition: transform 280ms ease;
+  /* ligera elevación en hover */
+}
+.about-photo-frame:hover .about-photo {
+  transform: translateY(-8px) scale(1.01);
+}
+
+/* para imitar el recorte tipo Josh (que parece la persona recortada sobre las nubes),
+   puedes usar mix-blend o simplemente dejar que la foto esté encima de las nubes.
+   Si quieres un recorte preciso, usa una versión PNG/SVG de la persona con fondo transparente. */
+
+/* Responsive: en pantallas pequeñas apilamos */
+@media (max-width: 880px) {
+  .about-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 5rem;
+  }
+  .about-right {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 1.25rem;
+  }
+  .about-photo-frame {
+    width: 260px;
+    aspect-ratio: 1 / 1.35;
+  }
+  .about-photo {
+    height: 360px;
+  }
+  .about-body p {
+    font-size: 0.98rem;
+  }
+}
+
+/* si quieres que la sección haga scroll hacia abajo naturalmente, no pongas overflow:hidden en body */

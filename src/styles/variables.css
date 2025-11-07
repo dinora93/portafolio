@@ -1,0 +1,18 @@
+:root{
+  /* Paleta inspirada en imágenes: azules fríos + acento violeta */
+  --accent: #8EA4D2;        /* azul claro / acento */
+  --accent-2: #6F2CE8;      /* morado brillante */
+  --bg-hero-start: #0f2936; /* azul muy oscuro */
+  --bg-hero-end: #07131a;   /* azul/negro */
+  --bg-dark: #0b1d2b;
+  --text-on-dark: #EAF6FB;
+  --text-dark: #0F1724;
+  --muted: #5B6B7A;
+  --page-bg: #FBFEFF;
+  --card-bg: #FFFFFF;
+}
+
+/* Reset suave */
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page-bg); color: var(--text-dark); -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; }
+a { color: inherit; }

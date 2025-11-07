@@ -1,0 +1,108 @@
+.hero-section {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+  text-align: left;
+  margin-top: 0px;
+}
+
+.hero-img-container {
+  background: linear-gradient(135deg, #8d6df1, #4cd7d0);
+  padding: 8px;
+  border-radius: 50%;
+  box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.hero-text h4 {
+  font-size: 18px;
+  color: #333;
+}
+
+.highlight {
+  color: #6E3C82;
+  font-weight: 600;
+}
+
+.hero-text h1 {
+  font-size: 30px;
+  margin: 10px 0;
+  color: #111;
+}
+
+.bold {
+  font-weight: 700;
+}
+
+.hero-details {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.5rem;
+}
+
+.hero-details li {
+  display: flex;
+  align-items: center;
+  margin: 15px 0;
+  font-size: 1rem;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+
+/* Íconos */
+.hero-details .icon {
+  margin-right: 10px;
+  color: #6E3C82;
+  /* color lila elegante */
+  font-size: 1.2rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Efecto al pasar el mouse */
+.hero-details li:hover {
+  transform: translateY(-5px);
+  transition: transform 0.20s ease;
+  color: #6a5acd;
+}
+
+.icon {
+  color: #8d6df1;
+}
+
+.social-icons {
+  display: flex;
+  gap: 30px;
+  font-size: 35px;
+  color: #111;
+  margin-top: 35px;
+}
+
+.social-icons svg:hover {
+  color: #AD9590;
+  cursor: pointer;
+}
+
+.footer {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #777;
+}

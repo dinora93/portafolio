@@ -1,0 +1,19 @@
+.contact h2 { color: var(--text-dark); }
+.contact .muted { color: var(--muted); margin-bottom: .8rem; }
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.contact-card {
+  background: var(--card-bg);
+  padding: 1rem;
+  border-radius: 10px;
+}
+.contact-card a { color: var(--accent); text-decoration: none; font-weight:600; }
+
+@media (max-width: 800px) {
+  .contact-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,141 @@
+.navbar {
+    width: 100%;
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 20px;/* Importa la fuente si quieres (opcional) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+
+
+/* Contenedor que centra los enlaces y coloca el toggle a la derecha */
+.nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* enlaces a la izquierda/centro, toggle a la derecha */
+  gap: 1rem;
+}
+
+
+
+/* estilo de links */
+.nav-links a {
+  display: inline-block;
+  text-decoration: none;
+  color: var(--nav-text, #111);
+  transition: transform 0.25s ease, color 0.25s ease;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  padding: 6px 4px;
+}
+
+/* link activo con barra inferior */
+.nav-links a.active {
+  color: var(--accent, #4cd7d0);
+  position: relative;
+}
+
+.nav-links a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 100%;
+  height: 3px;
+  background: var(--accent, #4cd7d0);
+  border-radius: 3px;
+}
+
+/* Hover: el texto se eleva */
+.nav-links a:hover {
+  transform: translateY(-6px);
+  color: var(--accent, #4cd7d0);
+}
+
+/* Logo en el centro/medio (si quieres separarlo) */
+.nav-logo {
+  font-weight: 700;
+  font-size: 40px;
+  font-family: 'Poppins', sans-serif;
+  color: var(--nav-text, #111);
+}
+
+/* Botón toggle del tema */
+.theme-toggle {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  color: var(--nav-text, #111);
+}
+
+/* efecto hover del icono */
+.theme-toggle:hover {
+  background: rgba(0,0,0,0.04);
+  transform: translateY(-3px);
+}
+
+/* pequeño ajuste para los SVG dentro del botón */
+.theme-toggle svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+
+/* RESPONSIVE: en móvil reducimos gap y usamos padding */
+@media (max-width: 760px) {
+  .nav-inner { padding: 10px 12px; gap: .6rem; }
+  .nav-links { gap: 1rem; font-size: 14px; }
+}
+
+}
+.nav-links a {
+    display: inline-block; /* 👈 necesario para que transform funcione */
+    text-decoration: none;
+    color: #111;
+    transition: all 0.3s ease;
+    font-family: 'Inter', sans-serif; /* opcional si quieres igualar el estilo */
+    padding: 0.5rem 1rem; /* un poco de espacio */
+}
+
+.nav-links a.active {
+    border-bottom: 2px solid #4cd7d0;
+    padding-bottom: 4px;
+    color: black;
+}
+
+.nav-links a:hover {
+    transform: translateY(-5px);
+    transition: transform 0.2s ease;
+    color: #8d6df1;
+}
+
+.nav-logo {
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.nav-dot {
+    width: 20px;
+    height: 20px;
+    background-color: #8d6df1;
+    border-radius: 50%;
+}
